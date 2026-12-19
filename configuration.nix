@@ -23,6 +23,7 @@
     };
     efi.canTouchEfiVariables = true;
   };
+  boot.loader.grub.configurationLimit = 5;
 
   boot.initrd.availableKernelModules = [
     "nvidia"
@@ -152,6 +153,7 @@
       tk
 
       vlc
+      handbrake
 
       darktable
       libreoffice-fresh

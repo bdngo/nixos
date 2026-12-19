@@ -50,6 +50,10 @@
     };
   };
 
+  programs.obs-studio = {
+    enable = true;
+  };
+
   programs.obsidian = {
     enable = true;
   };
