@@ -136,7 +136,7 @@
       kdePackages.kdenlive
       #  thunderbird
       signal-desktop
-      bluebubbles
+      # bluebubbles
       chatterino2
 
       kicad
@@ -156,7 +156,7 @@
       handbrake
 
       darktable
-      libreoffice-fresh
+      libreoffice
     ];
   };
 
