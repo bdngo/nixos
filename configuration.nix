@@ -61,7 +61,7 @@
   # Select internationalisation properties.
   i18n.defaultLocale = "en_US.UTF-8";
 
-  i18n.extraLocales = [ "en_DK.UTF-8/UTF-8" ];
+  i18n.extraLocales = [ "en_SE.UTF-8/UTF-8" ];
 
   i18n.extraLocaleSettings = {
     LC_ADDRESS = "en_US.UTF-8";
@@ -72,7 +72,7 @@
     LC_NUMERIC = "en_US.UTF-8";
     LC_PAPER = "en_US.UTF-8";
     LC_TELEPHONE = "en_US.UTF-8";
-    LC_TIME = "en_DK.UTF-8";
+    LC_TIME = "en_SE.UTF-8";
   };
 
   # Enable the X11 windowing system.
@@ -148,12 +148,11 @@
       tinymist
       nil
       lua-language-server
-      python313Packages.python-lsp-server
+      python314Packages.python-lsp-server
 
       tk
 
       vlc
-      handbrake
 
       darktable
       libreoffice

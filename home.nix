@@ -61,7 +61,7 @@
   programs.uv = {
     enable = true;
     settings = {
-      pip.python = "3.13";
+      pip.python = "3.14";
       python-downloads = "never";
     };
   };
